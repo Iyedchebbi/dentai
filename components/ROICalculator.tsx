@@ -45,7 +45,7 @@ export const ROICalculator: React.FC = () => {
 
     try {
       // Send data to n8n webhook
-      await fetch('https://n8nadminadmin.app.n8n.cloud/webhook-test/2bfa4dac-24fa-4f2a-ac2b-28c81f178448', {
+      await fetch('https://n8nadminadmin.app.n8n.cloud/webhook/2bfa4dac-24fa-4f2a-ac2b-28c81f178448', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
