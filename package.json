@@ -1,0 +1,42 @@
+{
+  "name": "dentai-scale",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI-driven business scaling for modern dental practices",
+  "author": "Iyed Chebbi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Iyedchebbi/dentai.git"
+  },
+  "keywords": [
+    "dental",
+    "ai",
+    "automation",
+    "landing-page",
+    "react",
+    "typescript",
+    "vite"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "lucide-react": "^0.560.0",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "framer-motion": "^12.23.26"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}

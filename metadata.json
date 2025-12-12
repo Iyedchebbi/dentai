@@ -1,0 +1,7 @@
+{
+  "name": "DentAI Scale",
+  "description": "AI-driven business scaling for modern dental practices.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
